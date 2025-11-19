@@ -28,7 +28,7 @@ export const SidebarExample = () => {
         {/* Inicio*/}
         <CNavItem href="/proyecto/" className="w-100"> 
           
-          <div className="d-flex flex-column align-items-center justify-content-center border-bottom py-4 w-100"> 
+          <div className="d-flex flex-column align-items-center justify-content-center border-bottom py-5 w-100"> 
             <CIcon icon={cilHome} size="xl" />
             <div className="text-center">Inicio</div> 
           </div>
@@ -36,7 +36,7 @@ export const SidebarExample = () => {
         
         {/* Inventario*/}
         <CNavItem href="/proyecto/Inventario" className="w-100">
-          <div className="d-flex flex-column align-items-center justify-content-center border-bottom py-4 w-100">
+          <div className="d-flex flex-column align-items-center justify-content-center border-bottom py-5 w-100">
             <CIcon icon={cilClipboard} size="xl" />
             <div className="text-center">Inventario</div>
           </div>
@@ -44,7 +44,7 @@ export const SidebarExample = () => {
         
         {/* Ventas */}
         <CNavItem href="/proyecto/ventas" className="w-100">
-          <div className="d-flex flex-column align-items-center justify-content-center border-bottom py-4 w-100">
+          <div className="d-flex flex-column align-items-center justify-content-center border-bottom py-4 w-100" >
             <CIcon icon={cilTask} size="xl" />
             <div className="text-center">Ventas</div>
           </div>
